@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-**Sokoban** — puzzle game built with **Bevy 0.20.0** (Rust).
+**Sokoban** — puzzle game built with **Bevy 0.20.1** (Rust).
 
 Features:
 - Multiple levels with target positions for boxes
